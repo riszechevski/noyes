@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Storm&display=swap');
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Rubik Storm", system-ui;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column; /* 👈 вот это главное */
+  background: #2E8B6B;
+  height: 300px;
+  width: 400px;
+  border-radius: 10%;
+}
+
+.buttons {
+  margin-top: 10px;
+}
+
+.no {
+  width: 75px;
+  height: 50px;
+  background-color: white;
+  border-radius: 10%;
+  border: none;
+  transition: all 0.01s ease;
+}
+
+.yes:hover {
+  opacity: 70%;;
+}
+
+.no:hover {
+  opacity: 70%;
+}
+
+.yes {
+  width: 75px;
+  height: 50px;
+  background-color: white;
+  border-radius: 10%;
+  border: none;
+}
+
+.text {
+  color: white;
+  font-family: "Rubik Storm", system-ui;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #237053;
+}
